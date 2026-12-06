@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Sriram's Pixel Workspace</title>
+  <desc id="desc">A cozy pixel-art desk with a coding terminal, plant, lamp, and sunset window.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6a96b"/><stop offset="1" stop-color="#82558d"/></linearGradient>
+  </defs>
+  <rect width="1000" height="430" rx="18" fill="#101722"/>
+  <rect x="18" y="18" width="964" height="394" rx="12" fill="#182333" stroke="#344358" stroke-width="4"/>
+  <rect x="54" y="58" width="250" height="174" fill="#0e1723" stroke="#344358" stroke-width="8"/>
+  <rect x="66" y="70" width="108" height="68" fill="url(#sky)"/><rect x="184" y="70" width="108" height="68" fill="url(#sky)"/>
+  <rect x="66" y="150" width="108" height="70" fill="#56466e"/><rect x="184" y="150" width="108" height="70" fill="#56466e"/>
+  <circle cx="235" cy="112" r="18" fill="#ffe08a"/><path d="M66 197h226l-42-34-31 16-42-27-48 38-25-16z" fill="#354d61"/>
+  <rect x="52" y="238" width="254" height="12" fill="#80583d"/>
+  <rect x="352" y="54" width="400" height="56" fill="#f2e8d5" stroke="#0d131b" stroke-width="6"/>
+  <text x="552" y="90" fill="#202733" text-anchor="middle" font-family="monospace" font-size="23" font-weight="700">S R I R A M  /  BUILD MODE</text>
+  <rect x="816" y="66" width="94" height="94" rx="47" fill="#f2e8d5" stroke="#0d131b" stroke-width="6"/>
+  <path d="M863 80v31l20 12" fill="none" stroke="#475364" stroke-width="5"/>
+  <rect x="350" y="150" width="400" height="198" fill="#0b1118" stroke="#080d12" stroke-width="10"/>
+  <rect x="365" y="165" width="370" height="168" fill="#12231f"/>
+  <text x="388" y="199" fill="#67e8a5" font-family="monospace" font-size="18">$ git status</text>
+  <text x="388" y="232" fill="#a8d7bd" font-family="monospace" font-size="16">On branch main</text>
+  <text x="388" y="261" fill="#a8d7bd" font-family="monospace" font-size="16">Building useful things...</text>
+  <text x="388" y="305" fill="#f6d365" font-family="monospace" font-size="16">&gt; ideas → code → repeat</text>
+  <rect x="535" y="348" width="32" height="10" fill="#65717d"/><rect x="510" y="358" width="82" height="9" fill="#65717d"/>
+  <rect x="326" y="371" width="450" height="18" fill="#80583d"/><rect x="352" y="389" width="15" height="20" fill="#60432f"/><rect x="737" y="389" width="15" height="20" fill="#60432f"/>
+  <rect x="805" y="254" width="142" height="10" fill="#80583d"/>
+  <rect x="826" y="224" width="17" height="30" fill="#dd6f55"/><rect x="848" y="214" width="17" height="40" fill="#e6b94f"/><rect x="870" y="220" width="17" height="34" fill="#65a77b"/><rect x="892" y="208" width="17" height="46" fill="#7b8fe5"/>
+  <rect x="120" y="298" width="74" height="55" fill="#bb7049"/><rect x="127" y="281" width="60" height="20" fill="#57a06b"/><rect x="142" y="256" width="20" height="37" fill="#60bd78"/><rect x="105" y="267" width="35" height="14" fill="#60bd78"/><rect x="164" y="249" width="36" height="14" fill="#60bd78"/>
+  <path d="M270 124l-27 90h54l-27-90z" fill="#f4cc67" opacity=".14"/><rect x="257" y="112" width="26" height="15" fill="#f4cc67"/><rect x="265" y="126" width="10" height="108" fill="#9ba8b5"/>
+  <text x="500" y="405" fill="#a9b5c3" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="3">CODE  ·  LEARN  ·  SHIP</text>
+</svg>

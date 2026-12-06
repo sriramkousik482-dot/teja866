@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="54" viewBox="0 0 960 54" role="img" aria-labelledby="title desc">
+  <title id="title">Featured projects</title><desc id="desc">Selected repositories to explore.</desc>
+  <text x="4" y="37" fill="#65e89a" font-family="monospace" font-size="25">&gt; SELECTED PROJECTS</text>
+  <path d="M337 27h615" stroke="#344358" stroke-width="2" stroke-dasharray="7 8"/>
+</svg>
