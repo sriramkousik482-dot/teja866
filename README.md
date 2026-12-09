@@ -1,13 +1,14 @@
 <div align="center">
 
-<img src="./profile-studio.svg" alt="Pixel-art coding desk with a GitHub terminal and a warm sunset window" width="100%" />
+<img src="./profile-studio.svg" alt="Pixel-art coding desk with a GitHub terminal and sunset window" width="100%" />
+<img src="./profile-banner.svg" alt="Sriram Kousik GitHub profile banner" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-sriramkousik482--dot-181717?style=for-the-badge&logo=github)](https://github.com/sriramkousik482-dot)
 [![Repositories](https://img.shields.io/badge/Explore-my%20repositories-2ea44f?style=for-the-badge)](https://github.com/sriramkousik482-dot?tab=repositories)
 
 </div>
 
-<img src="./profile-about.svg" alt="About this profile: software development, student projects, full-stack experiments, and coding practice." width="100%" />
+<img src="./profile-about.svg" alt="About this profile: software development, student projects, full-stack experiments, and coding practice" width="100%" />
 
 ## 🧩 Things I'm building
 
@@ -16,7 +17,24 @@
 - **[My portfolio](https://github.com/sriramkousik482-dot/my-portfolio)** — a place to bring projects together.
 - **[Profile README & SVGs](https://github.com/sriramkousik482-dot/teja866)** — this pixel-inspired profile design.
 
-<img src="./profile-projects.svg" alt="Explore the projects listed above" width="100%" />
+<img src="./profile-projects.svg" alt="Selected projects" width="100%" />
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/sriramkousik482-dot/coding-solutions">
+        <img src="./project-coding-solutions.svg" alt="Open coding-solutions repository" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/sriramkousik482-dot/teja866">
+        <img src="./project-profile.svg" alt="Open the teja866 profile repository" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+## 📊 GitHub statistics
 
 <div align="center">
 
@@ -25,9 +43,11 @@
 
 </div>
 
+<img src="./profile-activity.svg" alt="Pixel-style contribution activity over the last 28 weeks" width="100%" />
+
 ## 🛠️ Currently exploring
 
-Full-stack development, software engineering fundamentals, and practical project building. Browse the repositories for the latest work.
+Full-stack development, software engineering fundamentals, and practical project building.
 
 <div align="center">
 
